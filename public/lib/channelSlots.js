@@ -561,6 +561,8 @@ const VCENTER_SIZES = new Set(['320x50', '300x50', '468x60', '234x60', '728x90',
 const vcenterCopy = slot => slot.label !== 'LG.com' && VCENTER_SIZES.has(`${slot.w}x${slot.h}`);
 
 export function drawSlot(ctx, slot, art, cs, opts = {}) {
+  // Dark 톤 KV 는 Figma Dark 보드 자리가 따로 있는 사이즈(artDark)면 그 자리로 (지금은 LG.com ST0007 두 사이즈)
+  if (opts.kvTone === 'dark' && slot.artDark) slot = { ...slot, art: slot.artDark };
   if (slot.noCopy) slot = { ...slot, logo: null, rows: [], cta: null, disc: null };
   // 올린 이미지는 블프 판 자리(UPLOAD_ART)가 기준
   if (opts.kvAdjust) slot = adjustArt(opts.ground && UPLOAD_ART[slot.key] ? { ...slot, art: UPLOAD_ART[slot.key], uploadAdjusted: 1 } : slot, opts.kvAdjust);
