@@ -783,10 +783,10 @@ export const MKV_TEXT = {
 "headline": "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
 "subcopy": "Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod"
 },
-"lgcom-ST0044-pc-342x228": {
+"lgcom-ST0007-pc-342x228": {
 "headline": "Lorem ipsum dolor sit amet, consectetur adipiscing elit"
 },
-"lgcom-ST0044-mo-656x436": {
+"lgcom-ST0007-mo-656x436": {
 "headline": "Lorem ipsum dolor sit amet, consectetur adipiscing elit"
 },
 "lgcom-ST0001-pc-1600x400": {
